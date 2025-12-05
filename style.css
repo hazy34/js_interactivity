@@ -68,3 +68,30 @@ button:hover {
   border-radius: 8px;
   color: #333;
 }
+.list-section li {
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+.list-section li.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.list-section li:nth-child(even) {
+  background-color: #d2b48c; /* brown */
+}
+/* Dark Mode */
+body.dark-mode {
+  background: #333;
+  color: #fff;
+}
+
+body.dark-mode .farm-container {
+  background: #444;
+}
+
+body.dark-mode button {
+  background: #555;
+  color: white;
+}
